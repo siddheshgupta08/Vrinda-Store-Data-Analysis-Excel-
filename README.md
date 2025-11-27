@@ -2,7 +2,6 @@
 
 
 
----
 
 ## 📖 Overview  
 Vrinda Store aims to analyze its **2022 sales performance** to better understand customer behavior and identify emerging sales trends.  
